@@ -30,6 +30,12 @@ mongoose
   .catch((error) => {
     console.log(error, "Ye mongodb error hai");
   });
+
+app.use("/api", (req, res) => {
+  return res.send("API is running");
+});
+
+
 app.use("/user", route);
 app.use(route);
 app.listen(PORT, () => {

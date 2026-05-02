@@ -10,8 +10,6 @@ export const sendOtpMail = async (email, otp) => {
       pass: process.env.APP_PASS,
     },
   });
-console.log(process.env.EMAIL);
-console.log(process.env.APP_PASS);
 
   const mailOptions = {
     from: process.env.EMAIL,
